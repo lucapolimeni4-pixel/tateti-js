@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ta-Te-Ti Online P2P</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Librería PeerJS desde CDN (no requiere instalar nada) -->
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Ta-Te-Ti Online</h1>
+
+    <!-- Panel de conexión -->
+    <section class="panel-conexion">
+      <div class="fila">
+        <span>Tu ID de sala:</span>
+        <strong id="mi-id">Generando...</strong>
+        <button id="btn-copiar" disabled>Copiar</button>
+      </div>
+
+      <div class="fila">
+        <input type="text" id="input-rival-id" placeholder="Pegá el ID del rival acá" />
+        <button id="btn-conectar" disabled>Unirse</button>
+      </div>
+    </section>
+
+    <p id="estado" class="estado">Iniciando conexión con red P2P...</p>
+
+    <!-- Tablero 3x3 -->
+    <section id="tablero" class="tablero">
+      <button class="celda" data-index="0"></button>
+      <button class="celda" data-index="1"></button>
+      <button class="celda" data-index="2"></button>
+      <button class="celda" data-index="3"></button>
+      <button class="celda" data-index="4"></button>
+      <button class="celda" data-index="5"></button>
+      <button class="celda" data-index="6"></button>
+      <button class="celda" data-index="7"></button>
+      <button class="celda" data-index="8"></button>
+    </section>
+
+    <button id="btn-reiniciar" class="btn-reiniciar" hidden>Jugar otra vez</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
